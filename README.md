@@ -1,13 +1,5 @@
-# Financial Dashboard
+# Vue 3 + Vite
 
-Este projeto foi desenvolvido por Vitor Augusto Bordignon Zanchet.
+This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
-⚠️ AVISO LEGAL  
-Este repositório é público apenas para fins de portfólio e avaliação técnica.
-
-Todo o código-fonte, arquitetura, design e lógica de negócio são protegidos por
-direitos autorais. **Nenhuma parte deste projeto pode ser copiada, modificada,
-redistribuída ou utilizada**, total ou parcialmente, sem autorização expressa
-do autor.
-
-© 2026 – Todos os direitos reservados.
+Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).

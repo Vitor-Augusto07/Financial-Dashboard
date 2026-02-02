@@ -1,0 +1,18 @@
+/* Doughnut Chart Styles (Reusing same base) */
+.chart-card {
+  padding: 1.5rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 1rem;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+.chart-card__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-bottom: 1.5rem;
+}
+
+.chart-card__content {
+  max-height: 300px;
+}

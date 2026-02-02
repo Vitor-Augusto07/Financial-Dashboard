@@ -1,0 +1,326 @@
+.expense-list {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(4px);
+  border-radius: 1rem;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  overflow: hidden;
+}
+
+.expense-list__header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.expense-list--emerald .expense-list__header {
+  border-color: rgba(16, 185, 129, 0.3);
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.expense-list--blue .expense-list__header {
+  border-color: rgba(59, 130, 246, 0.3);
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.expense-list--orange .expense-list__header {
+  border-color: rgba(249, 115, 22, 0.3);
+  background: rgba(249, 115, 22, 0.1);
+}
+
+.expense-list__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.expense-list--emerald .expense-list__title { color: #34d399; }
+.expense-list--blue .expense-list__title { color: #60a5fa; }
+.expense-list--orange .expense-list__title { color: #fb923c; }
+
+.expense-list__add-btn {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.expense-list--emerald .expense-list__add-btn {
+  background: rgba(16, 185, 129, 0.2);
+}
+.expense-list--emerald .expense-list__add-btn:hover {
+  background: rgba(16, 185, 129, 0.4);
+}
+
+.expense-list--blue .expense-list__add-btn {
+  background: rgba(59, 130, 246, 0.2);
+}
+.expense-list--blue .expense-list__add-btn:hover {
+  background: rgba(59, 130, 246, 0.4);
+}
+
+.expense-list--orange .expense-list__add-btn {
+  background: rgba(249, 115, 22, 0.2);
+}
+.expense-list--orange .expense-list__add-btn:hover {
+  background: rgba(249, 115, 22, 0.4);
+}
+
+.expense-list__add-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.expense-list--emerald .expense-list__add-icon { color: #34d399; }
+.expense-list--blue .expense-list__add-icon { color: #60a5fa; }
+.expense-list--orange .expense-list__add-icon { color: #fb923c; }
+
+.expense-list__content {
+  padding: 1rem;
+}
+
+.expense-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.expense-item {
+  background: rgba(51, 65, 85, 0.3);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid rgba(71, 85, 105, 0.3);
+  transition: border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.expense-list--emerald .expense-item:hover { border-color: rgba(16, 185, 129, 0.3); }
+.expense-list--blue .expense-item:hover { border-color: rgba(59, 130, 246, 0.3); }
+.expense-list--orange .expense-item:hover { border-color: rgba(249, 115, 22, 0.3); }
+
+.expense-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.expense-item__title {
+  font-weight: 500;
+  color: white;
+}
+
+.expense-item__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.expense-item__value {
+  font-weight: 700;
+}
+
+.expense-list--emerald .expense-item__value { color: #34d399; }
+.expense-list--blue .expense-item__value { color: #60a5fa; }
+.expense-list--orange .expense-item__value { color: #fb923c; }
+
+.expense-item__remove-btn {
+  opacity: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.375rem;
+  background: rgba(239, 68, 68, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.expense-item:hover .expense-item__remove-btn {
+  opacity: 1;
+}
+
+.expense-item__remove-btn:hover {
+  background: rgba(239, 68, 68, 0.4);
+}
+
+.expense-item__remove-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+  color: #f87171;
+}
+
+.expense-item__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expense-item__date {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.expense-item__installment {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+.expense-list__empty {
+  text-align: center;
+  padding: 2rem 0;
+  color: #64748b;
+}
+
+.expense-list__footer {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(71, 85, 105, 0.5);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+
+.expense-list__subtotal-label {
+  color: #94a3b8;
+}
+
+.expense-list__subtotal-value {
+  font-weight: 600;
+}
+
+.expense-list--emerald .expense-list__subtotal-value { color: #34d399; }
+.expense-list--blue .expense-list__subtotal-value { color: #60a5fa; }
+.expense-list--orange .expense-list__subtotal-value { color: #fb923c; }
+
+/* Checkbox styles */
+.expense-item__left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.expense-item__checkbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.expense-item__checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.expense-item__checkmark {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid #475569;
+  border-radius: 0.375rem;
+  background: rgba(51, 65, 85, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.expense-item__checkbox:hover .expense-item__checkmark {
+  border-color: #34d399;
+}
+
+.expense-item__checkbox input:checked ~ .expense-item__checkmark {
+  background: #34d399;
+  border-color: #34d399;
+}
+
+.expense-item__checkbox input:checked ~ .expense-item__checkmark::after {
+  content: '';
+  width: 5px;
+  height: 9px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+/* Paid item styles */
+.expense-item--paid {
+  opacity: 0.7;
+  background: rgba(34, 197, 94, 0.1);
+  border-color: rgba(34, 197, 94, 0.2);
+}
+
+.expense-item__title--paid {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.expense-item__value--paid {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.expense-item__paid-badge {
+  font-size: 0.625rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  text-transform: uppercase;
+}
+
+/* Bank badge and info styles */
+.expense-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.expense-item__tags {
+  display: flex;
+  gap: 0.375rem;
+  flex-wrap: wrap;
+}
+
+.expense-item__bank-badge {
+  font-size: 0.625rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+.expense-item__category-badge {
+  font-size: 0.625rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.expense-item__badges {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+
